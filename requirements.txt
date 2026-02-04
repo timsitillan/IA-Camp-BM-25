@@ -1,0 +1,6 @@
+streamlit
+pandas
+duckduckgo-search
+requests
+geopy
+watchdog
